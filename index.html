@@ -848,6 +848,13 @@
                     <i class="fa-solid fa-envelope text-lg" aria-hidden="true"></i> <span data-i18n="share-ref-btn">Написати мені</span>
                 </a>
 
+                <div class="mt-4">
+                    <a id="share-deck" href="presentation/kyliushyk-military-ministry-uk.pptx" download class="inline-flex items-center gap-2.5 bg-slate-800 hover:bg-slate-700 dark:bg-slate-700 dark:hover:bg-slate-600 text-white font-extrabold py-3.5 px-7 rounded-xl transition-all shadow-md active:scale-95 text-base">
+                        <i class="fa-solid fa-display text-lg" aria-hidden="true"></i> <span data-i18n="share-deck-btn">Завантажити презентацію</span>
+                    </a>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 mt-3 max-w-md mx-auto" data-i18n="share-deck-note">Файл PowerPoint на 13 слайдів, з фото й нотатками для доповідача. Можна показати в церкві чи на малій групі або переслати на інший комп'ютер.</p>
+                </div>
+
                 <div class="flex items-center gap-4 my-8">
                     <span class="h-px bg-slate-200 dark:bg-slate-700 flex-grow"></span>
                     <span class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest whitespace-nowrap" data-i18n="share-or">або надішліть посилання</span>
@@ -1031,6 +1038,8 @@
                 "aria-top": "Нагору",
                 "share-or": "або надішліть посилання",
                 "share-ref-btn": "Написати мені",
+                "share-deck-btn": "Завантажити презентацію",
+                "share-deck-note": "Файл PowerPoint на 13 слайдів, з фото й нотатками для доповідача. Можна показати в церкві чи на малій групі або переслати на інший комп'ютер.",
                 "share-ref-p": "Якщо ця історія когось вам нагадала — просто напишіть мені, кого. Я зв'яжуся сам і скажу, що це ви порадили.",
                 "share-tag": "Поділитися",
                 "share-h": "Кому це варто почути?",
@@ -1242,6 +1251,8 @@
                 "aria-top": "Do góry",
                 "share-or": "albo wyślij link",
                 "share-ref-btn": "Napisz do mnie",
+                "share-deck-btn": "Pobierz prezentację",
+                "share-deck-note": "Plik PowerPoint, 13 slajdów ze zdjęciami i notatkami dla prelegenta (po angielsku). Można go pokazać w kościele lub na małej grupie albo wysłać na inny komputer.",
                 "share-ref-p": "Jeśli ktoś Ci się przypomniał — po prostu napisz mi, kto to. Skontaktuję się sam i powiem, że to Twoja rekomendacja.",
                 "share-tag": "Podziel się",
                 "share-h": "Kto powinien o tym usłyszeć?",
@@ -1452,6 +1463,8 @@
                 "aria-top": "Nach oben",
                 "share-or": "oder senden Sie den Link",
                 "share-ref-btn": "Schreiben Sie mir",
+                "share-deck-btn": "Präsentation herunterladen",
+                "share-deck-note": "PowerPoint-Datei mit 13 Folien, Fotos und Sprechernotizen (auf Englisch). Zum Zeigen in der Gemeinde oder im Hauskreis oder zum Weiterschicken an einen anderen Computer.",
                 "share-ref-p": "Wenn Ihnen jemand eingefallen ist — schreiben Sie mir einfach, wer. Ich melde mich selbst und sage, dass Sie es empfohlen haben.",
                 "share-tag": "Teilen",
                 "share-h": "Wer sollte davon erfahren?",
@@ -1807,6 +1820,8 @@
                 var usd = document.getElementById('ask-usd');
                 if (uah) uah.style.display = (lang === 'uk') ? '' : 'none';
                 if (usd) usd.style.display = (lang === 'uk') ? 'none' : '';
+                var deck = document.getElementById('share-deck');
+                if (deck) deck.setAttribute('href', 'presentation/kyliushyk-military-ministry-' + (lang === 'uk' ? 'uk' : 'en') + '.pptx');
             }
             if (sw) sw.addEventListener('change', updatePayVisibility);
             updatePayVisibility();
